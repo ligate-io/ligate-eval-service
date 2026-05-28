@@ -1,0 +1,21 @@
+# Node / TypeScript (proposed stack; adjust once locked)
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+coverage/
+
+# Env + secrets. Evaluator signing keys and LLM provider keys NEVER
+# get committed.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
